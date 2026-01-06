@@ -1,0 +1,45 @@
+package ma.projet.service;
+
+import ma.projet.classes.EmployeTache;
+import ma.projet.dao.IDao;
+import org.hibernate.SessionFactory;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+import java.util.List;
+
+@Service
+@Transactional
+public class EmployeTacheService implements IDao<EmployeTache> {
+
+    @Autowired
+    private SessionFactory sessionFactory;
+
+    @Override
+    public EmployeTache create(EmployeTache o) {
+        sessionFactory.getCurrentSession().save(o);
+        return o;
+    }
+
+    @Override
+    public EmployeTache update(EmployeTache o) {
+        sessionFactory.getCurrentSession().update(o);
+        return o;
+    }
+
+    @Override
+    public void delete(EmployeTache o) {
+        sessionFactory.getCurrentSession().delete(o);
+    }
+
+    @Override
+    public EmployeTache findById(int id) {
+        return sessionFactory.getCurrentSession().get(EmployeTache.class, id);
+    }
+
+    @Override
+    public List<EmployeTache> findAll() {
+        return sessionFactory.getCurrentSession()
+                .createQuery("from EmployeTache", EmployeTache.class).list();
+    }
+}

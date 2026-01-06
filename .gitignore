@@ -1,0 +1,68 @@
+# Compiled class files
+*.class
+
+# Logs and temp
+*.log
+*.tmp
+*.swp
+*~
+Thumbs.db
+.DS_Store
+
+# Build outputs (Maven / Gradle / generic)
+**/target/
+**/build/
+out/
+
+# Archives / distributions
+*.jar
+*.war
+*.ear
+*.zip
+
+# Maven wrapper - keep wrapper scripts and jar
+!**/mvnw
+!**/mvnw.cmd
+!**/.mvn/wrapper/maven-wrapper.jar
+!**/.mvn/wrapper/maven-wrapper.properties
+
+# Gradle wrapper - keep wrapper scripts and jar
+!**/gradlew
+!**/gradlew.bat
+!**/gradle/wrapper/gradle-wrapper.jar
+!**/gradle/wrapper/gradle-wrapper.properties
+
+# IDEs
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# Test / reports
+**/target/surefire-reports/
+**/build/reports/
+
+# OS and environment
+.env
+*.env
+local.properties
+
+# keep pom.xml, gradle files, source, wrappers
+!**/pom.xml
+!**/build.gradle
+!**/settings.gradle
